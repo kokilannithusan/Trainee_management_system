@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class DbConnection {
     private static final String URL = "jdbc:mysql://localhost:3306/sgic_trainee";
-    private static final String USER = "root";
+    private static final String USER = "";
     private static final String PASSWORD = "";
 
     static  {
